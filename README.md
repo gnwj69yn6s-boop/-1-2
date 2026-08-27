@@ -48,31 +48,6 @@ MOON PILLOW 광고는 잠들기 어려운 밤에서 시작해, 부드러운 달�
 | Scene 3 | 4~6초 | 사람이 베개에 머리를 기대자 표정이 편안해지고, 방 안 분위기가 따뜻하게 변한다. | 포근함이 깊은 잠을 부릅니다 | 따뜻함, 안정감 |
 | Scene 4 | 6~9초 | 베개 클로즈업과 함께 브랜드명, 슬로건이 화면 중앙에 나타난다. | 오늘 밤, 깊은 잠에 닿다 | 감성적, 프리미엄 |
 
----
-
-## 6. 폴더 구조
-
-```text
-moon-pillow-ai-ad/
-│
-├─ README.md
-├─ storyboard/
-│   └─ moon_pillow_storyboard.pdf
-│
-├─ prompts/
-│   └─ image_prompts.md
-│
-├─ images/
-│   ├─ scene1.png
-│   ├─ scene2.png
-│   ├─ scene3.png
-│   └─ scene4.png
-│
-└─ final/
-    └─ moon_pillow_ad.mp4
-
----
-
 ## 최종 광고 영상
 
 MOON PILLOW AI 광고 영상입니다.

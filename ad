@@ -1,0 +1,17 @@
+moon-pillow-ai-ad/
+│
+├─ README.md
+├─ storyboard/
+│   └─ moon_pillow_storyboard.pdf
+│
+├─ images/
+│   ├─ scene1.png
+│   ├─ scene2.png
+│   ├─ scene3.png
+│   └─ scene4.png
+│
+├─ prompts/
+│   └─ image_prompts.md
+│
+└─ final/
+    └─ moon_pillow_ad.mp4

@@ -81,6 +81,8 @@ MOON PILLOW AI 광고 영상입니다.
 브라우저가 video 태그를 지원하지 않습니다.
 </video>
 
-영상이 바로 보이지 않는 경우 아래 링크를 클릭해 확인할 수 있습니다.
+GitHub에서 영상이 바로 재생되지 않는 경우, 아래 썸네일 또는 링크를 클릭해 확인할 수 있습니다.
 
-[MOON PILLOW 광고 영상 보기](final/moon_pillow_ad.mp4)
+[![MOON PILLOW 광고 영상 썸네일](images/scene4.png)](final/moon_pillow_ad.mp4)
+
+[MOON PILLOW 광고 영상 직접 보기](final/moon_pillow_ad.mp4)
